@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidade - CT Império</title>
+    <title>Política de Privacidade - ct-império</title>
     <style>
         * {
             margin: 0;
@@ -12,154 +12,388 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
             line-height: 1.6;
             color: #333;
-            background-color: #f5f5f5;
-        }
-
-        .container {
-            max-width: 800px;
+            background-color: #fafafa;
+            max-width: 1000px;
             margin: 0 auto;
             padding: 20px;
-            background-color: #fff;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
         }
 
-        header {
+        /* Header */
+        .header {
             text-align: center;
-            padding: 30px 0;
-            border-bottom: 3px solid #4CAF50;
-            margin-bottom: 30px;
+            padding: 2rem 0;
+            border-bottom: 1px solid #e0e0e0;
+            margin-bottom: 2rem;
         }
 
-        h1 {
-            font-size: 2.5em;
-            color: #2c3e50;
-            margin-bottom: 10px;
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 0.5rem;
         }
 
         .last-update {
-            color: #7f8c8d;
-            font-size: 0.9em;
+            color: #666;
+            font-size: 0.9rem;
         }
 
-        h2 {
-            font-size: 1.8em;
-            color: #34495e;
-            margin-top: 40px;
-            margin-bottom: 15px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #ecf0f1;
+        /* Content */
+        .content {
+            background: white;
+            padding: 2rem;
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
         }
 
-        h3 {
-            font-size: 1.3em;
-            color: #16a085;
-            margin-top: 25px;
-            margin-bottom: 12px;
+        /* Table of Contents */
+        .toc {
+            background: #f8f8f8;
+            padding: 1.5rem;
+            border-left: 3px solid #4CAF50;
+            margin-bottom: 2.5rem;
+            font-size: 0.95rem;
         }
 
-        p {
-            margin-bottom: 15px;
-            text-align: justify;
+        .toc h3 {
+            color: #000;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            font-weight: 600;
         }
 
-        ul {
-            margin-left: 30px;
-            margin-bottom: 20px;
+        .toc ol {
+            list-style: none;
+            counter-reset: item;
         }
 
-        li {
-            margin-bottom: 8px;
+        .toc li {
+            counter-increment: item;
+            margin: 0.6rem 0;
+            padding-left: 1.5rem;
+            position: relative;
         }
 
-        .contact-box {
-            background-color: #ecf0f1;
-            padding: 20px;
-            border-radius: 8px;
-            margin-top: 30px;
+        .toc li:before {
+            content: counter(item) ".";
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: 500;
         }
 
-        .contact-box strong {
-            color: #2c3e50;
+        .toc a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.2s ease;
         }
 
-        .footer {
-            margin-top: 40px;
-            padding: 20px;
-            background-color: #34495e;
-            color: #fff;
-            text-align: center;
-            border-radius: 8px;
+        .toc a:hover {
+            color: #4CAF50;
         }
 
-        .highlight {
-            background-color: #fff9c4;
-            padding: 2px 6px;
+        /* Sections */
+        section {
+            margin-bottom: 2.5rem;
+            scroll-margin-top: 1rem;
+        }
+
+        section h2 {
+            color: #000;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        section h3 {
+            color: #444;
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin: 1.2rem 0 0.8rem 0;
+        }
+
+        section p {
+            margin-bottom: 1rem;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        section ul, section ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.2rem;
+        }
+
+        section li {
+            margin-bottom: 0.5rem;
+            color: #444;
+        }
+
+        /* Cards */
+        .info-card {
+            background: #f9f9f9;
             border-radius: 3px;
+            padding: 1.2rem;
+            margin: 1.2rem 0;
+            border-left: 3px solid #4CAF50;
         }
 
+        .warning-card {
+            background: #f5f5f5;
+            border-left: 3px solid #757575;
+            padding: 1rem;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: #f8f8f8;
+            padding: 1.5rem;
+            border-radius: 3px;
+            margin-top: 2rem;
+        }
+
+        .contact-info {
+            margin-top: 1rem;
+            padding: 1rem;
+            background: white;
+            border-radius: 3px;
+            border: 1px solid #eee;
+        }
+
+        .contact-email {
+            color: #4CAF50;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-email:hover {
+            text-decoration: underline;
+        }
+
+        /* Buttons */
+        .actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #eee;
+        }
+
+        .btn {
+            padding: 0.7rem 1.5rem;
+            border: none;
+            border-radius: 3px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary {
+            background: #4CAF50;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #45a049;
+        }
+
+        .btn-secondary {
+            background: #f5f5f5;
+            color: #333;
+            border: 1px solid #ddd;
+        }
+
+        .btn-secondary:hover {
+            background: #eee;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+            color: #666;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+        }
+
+        .agreement {
+            background: #f8f8f8;
+            padding: 1.2rem;
+            border-radius: 3px;
+            margin-top: 2rem;
+            border: 1px solid #e0e0e0;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive */
         @media (max-width: 768px) {
-            .container {
+            body {
                 padding: 15px;
             }
-
-            h1 {
-                font-size: 2em;
+            
+            .content {
+                padding: 1.5rem;
             }
-
-            h2 {
-                font-size: 1.5em;
+            
+            .header h1 {
+                font-size: 1.8rem;
             }
+            
+            section h2 {
+                font-size: 1.3rem;
+            }
+            
+            .actions {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
 
-            h3 {
-                font-size: 1.2em;
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            
+            .content {
+                padding: 1rem;
+            }
+            
+            .toc {
+                padding: 1rem;
+            }
+        }
+
+        /* Scroll to top */
+        .scroll-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #4CAF50;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            border: none;
+            font-size: 1.2rem;
+            z-index: 1000;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            background: #45a049;
+        }
+
+        /* Print styles */
+        @media print {
+            .actions, .scroll-top, .toc {
+                display: none;
+            }
+            
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .content {
+                box-shadow: none;
+                padding: 0;
             }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Política de Privacidade</h1>
-            <p class="last-update"><strong>Última atualização:</strong> 19/12/2025</p>
-        </header>
+    <header class="header">
+        <h1>Política de Privacidade</h1>
+        <div class="last-update">
+            <strong>Última atualização:</strong> 19/12/2025
+        </div>
+    </header>
 
-        <section>
+    <main class="content">
+        <!-- Table of Contents -->
+        <nav class="toc">
+            <h3>Índice</h3>
+            <ol>
+                <li><a href="#introduction">Introdução</a></li>
+                <li><a href="#info-collected">Informações que Coletamos</a></li>
+                <li><a href="#info-usage">Como Usamos suas Informações</a></li>
+                <li><a href="#info-sharing">Compartilhamento de Informações</a></li>
+                <li><a href="#storage-security">Armazenamento e Segurança</a></li>
+                <li><a href="#your-rights">Seus Direitos</a></li>
+                <li><a href="#cookies">Cookies e Tecnologias Similares</a></li>
+                <li><a href="#minors">Uso por Menores de Idade</a></li>
+                <li><a href="#data-transfer">Transferência Internacional de Dados</a></li>
+                <li><a href="#policy-changes">Alterações nesta Política</a></li>
+                <li><a href="#applicable-law">Legislação Aplicável</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ol>
+        </nav>
+
+        <!-- Sections -->
+        <section id="introduction">
             <h2>1. Introdução</h2>
-            <p>Esta Política de Privacidade descreve como o <strong>CT Império</strong> coleta, usa e protege as informações dos usuários. Ao utilizar nosso aplicativo, você concorda com as práticas descritas nesta política.</p>
+            <p>Esta Política de Privacidade descreve como o <strong>ct-império</strong> coleta, usa e protege as informações dos usuários. Ao utilizar nosso aplicativo, você concorda com as práticas descritas nesta política.</p>
+            <p>Estamos comprometidos em proteger sua privacidade e garantir que suas informações pessoais sejam tratadas com segurança e em conformidade com a legislação aplicável.</p>
         </section>
 
-        <section>
+        <section id="info-collected">
             <h2>2. Informações que Coletamos</h2>
             
-            <h3>2.1 Informações de Conta</h3>
-            <ul>
-                <li>Endereço de e-mail</li>
-                <li>Nome de usuário</li>
-                <li>Senha (armazenada de forma criptografada)</li>
-            </ul>
+            <div class="info-card">
+                <h3>2.1 Informações de Conta</h3>
+                <ul>
+                    <li>Endereço de e-mail</li>
+                    <li>Nome de usuário</li>
+                    <li>Senha (armazenada de forma criptografada)</li>
+                </ul>
+            </div>
 
-            <h3>2.2 Informações de Uso</h3>
-            <ul>
-                <li>Dados de navegação dentro do aplicativo</li>
-                <li>Preferências e configurações do usuário</li>
-                <li>Informações sobre o dispositivo (modelo, sistema operacional, versão do app)</li>
-                <li>Logs de acesso e atividades no aplicativo</li>
-            </ul>
+            <div class="info-card">
+                <h3>2.2 Informações de Uso</h3>
+                <ul>
+                    <li>Dados de navegação dentro do aplicativo</li>
+                    <li>Preferências e configurações do usuário</li>
+                    <li>Informações sobre o dispositivo (modelo, sistema operacional, versão do app)</li>
+                    <li>Logs de acesso e atividades no aplicativo</li>
+                </ul>
+            </div>
 
-            <h3>2.3 Informações Técnicas</h3>
-            <ul>
-                <li>Endereço IP</li>
-                <li>Identificadores de dispositivo</li>
-                <li>Dados de desempenho e diagnóstico do aplicativo</li>
-            </ul>
+            <div class="info-card">
+                <h3>2.3 Informações Técnicas</h3>
+                <ul>
+                    <li>Endereço IP</li>
+                    <li>Identificadores de dispositivo</li>
+                    <li>Dados de desempenho e diagnóstico do aplicativo</li>
+                </ul>
+            </div>
         </section>
 
-        <section>
+        <section id="info-usage">
             <h2>3. Como Usamos suas Informações</h2>
-            <p>Utilizamos as informações coletadas para:</p>
+            <p>Utilizamos as informações coletadas para os seguintes propósitos:</p>
             <ul>
                 <li>Criar e gerenciar sua conta</li>
                 <li>Fornecer funcionalidades do aplicativo</li>
@@ -171,9 +405,12 @@
             </ul>
         </section>
 
-        <section>
+        <section id="info-sharing">
             <h2>4. Compartilhamento de Informações</h2>
-            <p><span class="highlight">Não vendemos suas informações pessoais.</span> Podemos compartilhar dados apenas nas seguintes situações:</p>
+            <div class="warning-card">
+                <p><strong>Importante:</strong> Não vendemos suas informações pessoais.</p>
+            </div>
+            <p>Podemos compartilhar dados apenas nas seguintes situações:</p>
             <ul>
                 <li>Com prestadores de serviços que nos auxiliam na operação do app</li>
                 <li>Quando exigido por lei ou ordem judicial</li>
@@ -182,7 +419,7 @@
             </ul>
         </section>
 
-        <section>
+        <section id="storage-security">
             <h2>5. Armazenamento e Segurança</h2>
             
             <h3>5.1 Segurança</h3>
@@ -198,7 +435,7 @@
             <p>Mantemos suas informações pelo tempo necessário para fornecer nossos serviços ou conforme exigido por lei. Você pode solicitar a exclusão de sua conta a qualquer momento.</p>
         </section>
 
-        <section>
+        <section id="your-rights">
             <h2>6. Seus Direitos</h2>
             <p>Você tem direito a:</p>
             <ul>
@@ -209,47 +446,152 @@
                 <li>Exportar seus dados</li>
                 <li>Opor-se ao processamento de seus dados</li>
             </ul>
-            <p>Para exercer esses direitos, entre em contato conosco através do e-mail indicado na seção de contato.</p>
+            <p>Para exercer esses direitos, entre em contato conosco através do e-mail fornecido na seção de Contato.</p>
         </section>
 
-        <section>
+        <section id="cookies">
             <h2>7. Cookies e Tecnologias Similares</h2>
             <p>Utilizamos cookies e tecnologias similares para melhorar a funcionalidade do aplicativo e sua experiência. Você pode gerenciar as preferências de cookies nas configurações do app.</p>
         </section>
 
-        <section>
+        <section id="minors">
             <h2>8. Uso por Menores de Idade</h2>
             <p>Nosso aplicativo não é direcionado a menores de 13 anos. Não coletamos intencionalmente informações de crianças. Se tomarmos conhecimento de que coletamos dados de um menor, excluiremos essas informações imediatamente.</p>
         </section>
 
-        <section>
+        <section id="data-transfer">
             <h2>9. Transferência Internacional de Dados</h2>
             <p>Suas informações podem ser transferidas e processadas em servidores localizados fora do seu país de residência. Garantimos que essas transferências seguem as leis aplicáveis de proteção de dados.</p>
         </section>
 
-        <section>
+        <section id="policy-changes">
             <h2>10. Alterações nesta Política</h2>
             <p>Podemos atualizar esta Política de Privacidade periodicamente. Notificaremos você sobre mudanças significativas através do aplicativo ou por e-mail. A data da última atualização será sempre indicada no topo deste documento.</p>
         </section>
 
-        <section>
+        <section id="applicable-law">
             <h2>11. Legislação Aplicável</h2>
             <p>Esta política é regida pelas leis brasileiras, incluindo a <strong>Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018)</strong>.</p>
         </section>
 
-        <section>
+        <section id="contact">
             <h2>12. Contato</h2>
-            <p>Se você tiver dúvidas sobre esta Política de Privacidade ou sobre como tratamos suas informações, entre em contato conosco:</p>
-            
-            <div class="contact-box">
-                <p><strong>E-mail:</strong> maanoelaurias@gmail.com</p>
-                <p><strong>Responsável pela Proteção de Dados:</strong> Manoela Urias</p>
+            <div class="contact-section">
+                <p>Se você tiver dúvidas sobre esta Política de Privacidade ou sobre como tratamos suas informações, entre em contato conosco:</p>
+                
+                <div class="contact-info">
+                    <p><strong>E-mail:</strong></p>
+                    <a href="mailto:maanoelaurias@gmail.com" class="contact-email">maanoelaurias@gmail.com</a>
+                    
+                    <p style="margin-top: 1rem;"><strong>Responsável pela Proteção de Dados:</strong></p>
+                    <p>Manuela Urias</p>
+                </div>
             </div>
         </section>
 
-        <div class="footer">
-            <p>Ao utilizar o <strong>CT Império</strong>, você declara ter lido, compreendido e concordado com esta Política de Privacidade.</p>
+        <!-- Agreement -->
+        <div class="agreement">
+            <p><strong>Declaração de Consentimento</strong></p>
+            <p>Ao utilizar o ct-império, você declara ter lido, compreendido e concordado com esta Política de Privacidade.</p>
         </div>
-    </div>
+
+        <!-- Actions -->
+        <div class="actions">
+            <button class="btn btn-primary" onclick="window.print()">
+                Imprimir Política
+            </button>
+            <button class="btn btn-secondary" onclick="downloadPDF()">
+                Baixar como PDF
+            </button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 ct-império. Todos os direitos reservados.</p>
+        <p>Esta política pode ser atualizada periodicamente. Verifique sempre a data da última atualização.</p>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" onclick="scrollToTop()" aria-label="Voltar ao topo">
+        ↑
+    </button>
+
+    <script>
+        // Scroll to top functionality
+        const scrollTopBtn = document.querySelector('.scroll-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Smooth scroll for table of contents links
+        document.querySelectorAll('.toc a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 20,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Download PDF simulation
+        function downloadPDF() {
+            alert('Para baixar como PDF, use a função de impressão do navegador e selecione "Salvar como PDF".\n\nOu entre em contato para solicitar uma cópia em PDF.');
+            window.print();
+        }
+
+        // Add current year to footer
+        document.addEventListener('DOMContentLoaded', () => {
+            const yearElement = document.querySelector('.footer p');
+            if (yearElement) {
+                yearElement.innerHTML = yearElement.innerHTML.replace('2025', new Date().getFullYear());
+            }
+        });
+
+        // Highlight current section in TOC
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.toc a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                    link.style.color = '#4CAF50';
+                    link.style.fontWeight = '500';
+                } else {
+                    link.style.color = '';
+                    link.style.fontWeight = '';
+                }
+            });
+        });
+    </script>
 </body>
 </html>
